@@ -1,6 +1,6 @@
 Welcome to the minimal wiki!
 
-h2. Projects using minimal
+# Projects using minimal
 
 * [Shroud](http://concept-not-found.github.com/shroud/)
     * Modifications:
